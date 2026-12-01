@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b14"><title>VaroDix — Private Space</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="intro" id="intro"><div class="orb"></div><div class="brand big">VARO<span>DIX</span></div><p>YOUR PRIVATE SPACE</p></div>
+<div class="bg-glow"></div>
+<main id="app" class="shell hidden">
+<header class="top"><div class="brand">VARO<span>DIX</span></div><div class="top-right"><span id="roleTag" class="role"></span><button id="logout" class="ghost hidden">Çıxış</button></div></header>
+<section id="login" class="login card">
+<div class="logo-mark"><span>V</span></div><p class="eyebrow">PRIVATE ARCHIVE</p><h1>Özəl məkanına<br><em>xoş gəlmisən.</em></h1>
+<p class="muted">Davam etmək üçün giriş məlumatlarını daxil et.</p>
+<form id="loginForm"><label>İstifadəçi adı<input name="username" autocomplete="username" required placeholder="Username"></label><label>Şifrə<input name="password" type="password" autocomplete="current-password" required placeholder="Password"></label><button class="primary" type="submit">Təhlükəsiz daxil ol <span>→</span></button><p id="loginError" class="error"></p></form>
+<div class="lock-note">⌁ Şifrəli giriş · Özəl paylaşım arxivi</div>
+</section>
+<section id="dashboard" class="hidden">
+<div class="welcome"><div><p class="eyebrow">PRIVATE COLLECTION</p><h1>Paylaşımlar <em>məkanın.</em></h1><p class="muted">Məlumatlar, xatirələr və videolar bir yerdə.</p></div><div class="pulse">✦</div></div>
+<nav class="tabs"><button class="tab active" data-section="all">Hamısı</button><button class="tab" data-section="info">Məlumatlar</button><button class="tab" data-section="photos">Şəkillər</button><button class="tab" data-section="videos">Videolar</button></nav>
+<div id="adminComposer" class="card composer hidden"><div class="composer-head"><div><p class="eyebrow">ADMIN STUDIO</p><h2>Yeni paylaşım</h2></div><span class="plus">＋</span></div>
+<form id="postForm"><div class="form-grid"><label>Bölmə<select name="section"><option value="info">Məlumatlar</option><option value="photos">Şəkillər</option><option value="videos">Videolar</option></select></label><label>Başlıq<input name="title" required maxlength="160" placeholder="Paylaşımın adı"></label></div><label>Açıqlama<textarea name="body" rows="3" placeholder="Əlavə məlumat..."></textarea></label><label class="filepick">＋ Fayl seç (foto, video, audio və ya PDF)<input name="file" type="file" accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm,video/quicktime,application/pdf"></label><button class="primary">Paylaşımı əlavə et →</button><p id="postError" class="error"></p></form></div>
+<div id="posts" class="posts"></div>
+</section>
+<footer>VARODIX <span>·</span> PRIVATE BY DESIGN</footer>
+</main>
+<script src="/app.js"></script>
+</body></html>
