@@ -18,7 +18,15 @@ A responsive private web archive with two access roles (one shared admin credent
 4. Run `npm install` then `npm start`.
 5. Open `http://localhost:3000`.
 
-## Deploy to Render
+## GitHub repository and publishing
+
+**GitHub repository:** Create it as **Private** and upload these files. Never commit `.env`, `data/`, `uploads/`, or `node_modules/`.
+
+**Important about GitHub Pages:** GitHub Pages only hosts static HTML/CSS/JS. It cannot run this project's `server.js`, Node.js sessions, SQLite database, protected media routes, login API, or uploads. Therefore, publishing this project as a GitHub Pages site alone will show the interface but login, posts, comments, and uploads will not work securely. The asset paths are relative so the design files load under a GitHub Pages project URL, but the application requires its backend.
+
+## Deploy the complete working site
+
+Use a Render **Web Service** connected to the Private GitHub repository (not GitHub Pages). Render runs `server.js` and provides HTTPS. Keep the repository private; Render can deploy from a private connected repository.
 
 1. Create a **Private** GitHub repository and upload the project files (do not upload `.env`, `data/`, `uploads/`, or `node_modules/`).
 2. Create a Render Web Service connected to that repository.
